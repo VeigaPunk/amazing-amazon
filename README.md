@@ -1,5 +1,7 @@
 # Amazing Amazon
 
+**Latest release:** [github.com/VeigaPunk/amazing-amazon/releases/latest](https://github.com/VeigaPunk/amazing-amazon/releases/latest) — chrome.zip · edge.zip · firefox.zip
+
 A clean integration between Amazon and LibGen. It adds direct search
 shortcuts on Amazon book pages so you can quickly check a title
 before deciding to buy.
